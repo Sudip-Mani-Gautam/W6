@@ -1,0 +1,14 @@
+D:\IIC Download\w6\ConsoleApp6\bin\Debug\net9.0\ConsoleApp6.exe
+D:\IIC Download\w6\ConsoleApp6\bin\Debug\net9.0\ConsoleApp6.deps.json
+D:\IIC Download\w6\ConsoleApp6\bin\Debug\net9.0\ConsoleApp6.runtimeconfig.json
+D:\IIC Download\w6\ConsoleApp6\bin\Debug\net9.0\ConsoleApp6.dll
+D:\IIC Download\w6\ConsoleApp6\bin\Debug\net9.0\ConsoleApp6.pdb
+D:\IIC Download\w6\ConsoleApp6\obj\Debug\net9.0\ConsoleApp6.GeneratedMSBuildEditorConfig.editorconfig
+D:\IIC Download\w6\ConsoleApp6\obj\Debug\net9.0\ConsoleApp6.AssemblyInfoInputs.cache
+D:\IIC Download\w6\ConsoleApp6\obj\Debug\net9.0\ConsoleApp6.AssemblyInfo.cs
+D:\IIC Download\w6\ConsoleApp6\obj\Debug\net9.0\ConsoleApp6.csproj.CoreCompileInputs.cache
+D:\IIC Download\w6\ConsoleApp6\obj\Debug\net9.0\ConsoleApp6.dll
+D:\IIC Download\w6\ConsoleApp6\obj\Debug\net9.0\refint\ConsoleApp6.dll
+D:\IIC Download\w6\ConsoleApp6\obj\Debug\net9.0\ConsoleApp6.pdb
+D:\IIC Download\w6\ConsoleApp6\obj\Debug\net9.0\ConsoleApp6.genruntimeconfig.cache
+D:\IIC Download\w6\ConsoleApp6\obj\Debug\net9.0\ref\ConsoleApp6.dll
